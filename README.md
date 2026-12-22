@@ -4,7 +4,7 @@ This repository contains my C programming exercises and assignments completed wh
 
 ## 📌 Current Progress
 
-The repository currently includes **Unit 2**, with **5 assignments (34 exercises)** and **10 midterm practice programs**.
+The repository currently includes **Unit 2**, with **6 assignments (39 exercises)** and **10 midterm practice programs**.
 
 | Section | Topics | Programs |
 |---|---|---:|
@@ -13,6 +13,7 @@ The repository currently includes **Unit 2**, with **5 assignments (34 exercises
 | [Assignment 3](Unit%202/Assignment%203/README.md) | Arrays, strings, `break`, and `continue` | 10 |
 | [Assignment 4](Unit%202/Assignment%204/README.md) | Prime numbers, factorial, reversing a sentence, recursion and power calculation | 4 |
 | [Assignment 5](Unit%202/Assignment%205/README.md) | Structures, arrays of structures, passing structures to functions, and macros | 5 |
+| [Assignment 6](Unit%202/Assignment%206/README.md) | Pointers, pointer arithmetic, strings, arrays, and pointers to structures | 5 |
 | [Midterm Codes](Unit%202/Midterm_Codes/README.md) | Recursion, number operations, arrays, strings, binary representation and bit counting | 10 |
 
 ## 📁 Repository Structure
@@ -38,6 +39,9 @@ Mastering-Embedded-System-Diploma/
     │   ├── README.md
     │   └── EX_1.c ... EX_4.c
     ├── Assignment 5/
+    │   ├── README.md
+    │   └── EX_1.c ... EX_5.c
+    ├── Assignment 6/
     │   ├── README.md
     │   └── EX_1.c ... EX_5.c
     └── Midterm_Codes/
